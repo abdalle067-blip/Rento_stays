@@ -1,0 +1,379 @@
+{
+  "common": {
+    "brand": "Rento",
+    "tagline": "Find Your Place.",
+    "currency": "DJF",
+    "nav": {
+      "homes": "Rento Homes",
+      "stays": "Rento Stays",
+      "howItWorks": "How It Works",
+      "marketReport": "Market Report",
+      "about": "About",
+      "contact": "Contact",
+      "signIn": "Sign In",
+      "listProperty": "List Your Property"
+    },
+    "footer": {
+      "rights": "All rights reserved.",
+      "browse": "Browse",
+      "partners": "Partners",
+      "company": "Company",
+      "forOwners": "For Owners",
+      "forBrokers": "For Brokers",
+      "guarantee": "The Rento Guarantee",
+      "privacy": "Privacy",
+      "terms": "Terms"
+    },
+    "cta": {
+      "browse": "Browse Listings",
+      "bookVisit": "Book a Visit",
+      "bookNow": "Book Now",
+      "makeOffer": "Make an Offer",
+      "search": "Search",
+      "viewAll": "View All",
+      "viewDetails": "View Details",
+      "learnMore": "Learn More"
+    },
+    "language": "Language",
+    "switchToFrench": "Français",
+    "whatsappLabel": "Chat on WhatsApp"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Djibouti's first digital property platform",
+      "title": "Find Your Place.",
+      "subtitle": "Real verified listings. No broker fees for clients. Book visits and negotiate online — transparently.",
+      "primaryCta": "Browse Homes",
+      "secondaryCta": "Browse Stays"
+    },
+    "search": {
+      "title": "Search properties",
+      "service": "Service",
+      "serviceHomes": "Long-term (Homes)",
+      "serviceStays": "Short-term (Stays)",
+      "area": "Area",
+      "areaPlaceholder": "Any area",
+      "budget": "Max budget",
+      "budgetPlaceholder": "Any budget",
+      "rooms": "Rooms",
+      "roomsAny": "Any",
+      "submit": "Search"
+    },
+    "services": {
+      "title": "Two ways to find your place",
+      "homes": {
+        "name": "Rento Homes",
+        "tag": "Long-term rentals",
+        "description": "Verified long-term rentals with real photos, GPS-confirmed locations, in-platform negotiation, and a 10-point Rento Score on every listing.",
+        "points": [
+          "Verified photos and locations",
+          "Book visits online",
+          "Negotiate transparently",
+          "Zero broker fees for you"
+        ]
+      },
+      "stays": {
+        "name": "Rento Stays",
+        "tag": "Short-term guest houses",
+        "comingSoon": "Coming soon",
+        "description": "Short stays for expats, NGO workers, military personnel, and business travellers — nightly, weekly and monthly rates booked online before arrival.",
+        "points": [
+          "Nightly, weekly, monthly",
+          "Instant or confirmed booking",
+          "Vetted hosts only",
+          "Local support on arrival"
+        ]
+      }
+    },
+    "featured": {
+      "title": "Featured listings",
+      "subtitle": "Hand-picked, verified, and ready to visit."
+    },
+    "howItWorks": {
+      "title": "Renting in Djibouti, finally simple",
+      "subtitle": "No more chasing brokers on WhatsApp. Here's how Rento works.",
+      "steps": [
+        {
+          "title": "Browse verified listings",
+          "body": "Every photo, price, and pin is checked by our team before going live."
+        },
+        {
+          "title": "Book your visit online",
+          "body": "Pick a date and time. We confirm by WhatsApp within 24 hours."
+        },
+        {
+          "title": "Negotiate in writing",
+          "body": "Make a written offer through the platform. Every message is timestamped."
+        },
+        {
+          "title": "Sign with confidence",
+          "body": "Owner pays the commission only after the contract is signed."
+        }
+      ]
+    },
+    "guarantee": {
+      "title": "The Rento Guarantee",
+      "body": "If a property doesn't match what's online, your visit is free and we find you a better match within 48 hours.",
+      "cta": "Read the guarantee"
+    }
+  },
+  "listings": {
+    "title": "All listings",
+    "subtitle": "Verified rentals across Djibouti City.",
+    "filters": {
+      "service": "Service",
+      "area": "Area",
+      "anyArea": "All areas",
+      "budget": "Max budget (DJF)",
+      "rooms": "Rooms",
+      "furnished": "Furnished",
+      "any": "Any",
+      "yes": "Yes",
+      "no": "No",
+      "availableNow": "Available now",
+      "reset": "Reset filters",
+      "apply": "Apply"
+    },
+    "results": {
+      "count": "{count} properties",
+      "empty": "No properties match your filters.",
+      "sortLabel": "Sort",
+      "sortRecent": "Most recent",
+      "sortPriceAsc": "Price: low to high",
+      "sortPriceDesc": "Price: high to low",
+      "sortScore": "Highest Rento Score"
+    },
+    "card": {
+      "perMonth": "/month",
+      "bedrooms": "{n} bd",
+      "bathrooms": "{n} ba",
+      "furnished": "Furnished",
+      "availableFrom": "Available {date}"
+    }
+  },
+  "listing": {
+    "score": {
+      "label": "Rento Score",
+      "outOf": "out of 10",
+      "criteria": {
+        "condition": "Condition",
+        "light": "Natural light",
+        "value": "Value for money",
+        "location": "Location quality",
+        "accuracy": "Accuracy vs photos"
+      }
+    },
+    "details": {
+      "title": "Details",
+      "area": "Area",
+      "bedrooms": "Bedrooms",
+      "bathrooms": "Bathrooms",
+      "furnished": "Furnished",
+      "availableFrom": "Available from",
+      "monthlyRent": "Monthly rent"
+    },
+    "location": "Location",
+    "description": "About this property",
+    "gallery": "Photos",
+    "offer": {
+      "title": "Make a written offer",
+      "rent": "Proposed monthly rent (DJF)",
+      "moveIn": "Move-in date",
+      "message": "Message to owner",
+      "submit": "Send offer"
+    },
+    "visit": {
+      "title": "Book a visit",
+      "date": "Pick a date",
+      "time": "Pick a time",
+      "submit": "Request visit",
+      "smallprint": "We'll confirm via WhatsApp within 24 hours."
+    },
+    "guaranteeBadge": "Backed by the Rento Guarantee"
+  },
+  "howItWorks": {
+    "title": "How Rento works",
+    "subtitle": "Built to replace the informal broker system in Djibouti.",
+    "forClientsTitle": "For clients",
+    "forOwnersTitle": "For owners",
+    "comparisonTitle": "Rento vs traditional broker",
+    "comparison": {
+      "headers": { "criterion": "What you get", "rento": "Rento", "traditional": "Traditional broker" },
+      "rows": [
+        { "criterion": "Verified photos and price", "rento": "Always", "traditional": "Rare" },
+        { "criterion": "Broker fee for clients", "rento": "Zero", "traditional": "1–3 months rent" },
+        { "criterion": "Documented negotiation", "rento": "Every message saved", "traditional": "WhatsApp chaos" },
+        { "criterion": "GPS-verified location", "rento": "Yes", "traditional": "Vague directions" },
+        { "criterion": "If listing misrepresents", "rento": "Free visit + 48h replacement", "traditional": "Your problem" }
+      ]
+    }
+  },
+  "about": {
+    "title": "About Rento",
+    "subtitle": "Djibouti's first digital property platform.",
+    "missionTitle": "Our mission",
+    "missionBody": "Replace the informal broker system with a transparent, verified, digital marketplace — so finding a home in Djibouti stops feeling like a guessing game.",
+    "founderTitle": "Founder note",
+    "founderBody": "Rento was built by Djiboutians who got tired of brokers showing two photos and asking for three months rent. We believe finding a home should be transparent, fast, and free for renters. Owners pay only when a deal is signed."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "We answer on WhatsApp within a few hours, every day.",
+    "whatsappCta": "Message us on WhatsApp",
+    "emailLabel": "Email"
+  },
+  "marketReport": {
+    "title": "Djibouti rental market report",
+    "subtitle": "Average asking rents by neighborhood, updated monthly.",
+    "comingSoon": "First report drops once we reach 100 verified listings."
+  },
+  "guarantee": {
+    "title": "The Rento Guarantee",
+    "promise": "If any property you visit doesn't match what was shown on Rento, we cover the wasted visit and find you a better match within 48 hours.",
+    "howItWorks": "After every visit we ask one question on WhatsApp: did the property match the listing? One tap tells us \"no\" and our team finds you alternatives the same day.",
+    "smallprint": "Applies to all Rento Homes listings."
+  },
+  "owner": {
+    "submit": {
+      "title": "List your property",
+      "subtitle": "Free to list. We charge a commission only when a contract is signed."
+    }
+  },
+  "broker": {
+    "landing": {
+      "headline": "Become a Rento Partner — Earn More. Work Smarter.",
+      "subtitle": "We turn your listings into a professional, trustworthy presence — so you spend less time chasing and more time closing.",
+      "primaryCta": "Become a Rento Partner",
+      "secondaryCta": "Read the partner agreement",
+      "benefitsTitle": "Why brokers choose Rento",
+      "benefits": [
+        { "title": "Earn 50–60%", "body": "Of every commission closed on your submitted listings. Paid by D-Money / Wave after the contract is signed." },
+        { "title": "Inquiries straight to WhatsApp", "body": "You stay in control of your schedule. Clients reach you through Rento — never directly to your number." },
+        { "title": "We do the boring parts", "body": "Photos, description in English and French, pricing check, GPS verification — handled by Rento." },
+        { "title": "Live earnings tracker", "body": "See which listings are pending, live, rented and what you've earned, anytime, on your phone." }
+      ],
+      "howTitle": "How it works",
+      "howSteps": [
+        { "title": "Apply in 2 minutes", "body": "Name, phone, area, ID photo. That's it." },
+        { "title": "We verify and welcome you", "body": "We confirm by WhatsApp within 24 hours." },
+        { "title": "Submit listings from your phone", "body": "Photos and location — that's all we need." },
+        { "title": "Get paid when deals close", "body": "Mobile money payout, full transparency on every deal." }
+      ],
+      "trustTitle": "Your data is private. Always.",
+      "trustBody": "Your phone number, ID, and submissions are never shared with anyone outside the Rento team. We use your ID only to confirm who you are and protect your earnings.",
+      "ctaSection": "Ready to grow your business?",
+      "ctaSectionCta": "Start your application"
+    },
+    "register": {
+      "title": "Become a Rento Partner",
+      "subtitle": "Earn more. Work smarter. Apply in 2 minutes.",
+      "intro": "We just need a few things to verify you. Your phone and ID are never shared publicly — they protect you and your future earnings.",
+      "personalSection": "About you",
+      "fullName": "Full name",
+      "fullNameHint": "As written on your national ID.",
+      "phone": "WhatsApp phone number",
+      "phonePlaceholder": "+253 77 00 00 00",
+      "phoneHint": "We send confirmations and client inquiries here. Never shared publicly.",
+      "businessSection": "Your work",
+      "area": "Main area of operation",
+      "areaPlaceholder": "Pick the area you know best",
+      "propertiesCount": "How many properties do you currently manage?",
+      "propertiesAny": "Just getting started",
+      "idSection": "Identity verification",
+      "idUpload": "Upload a photo of your national ID",
+      "idHint": "Used only for verification by the Rento team. Never shared, never published.",
+      "agreementSection": "Partner agreement",
+      "agreementSummary": "Before you submit, please read and accept the Rento Partner Agreement.",
+      "agreementReadFull": "Read the full agreement",
+      "agreementConsent": "I have read and accept the Rento Partner Agreement.",
+      "submit": "Submit my application",
+      "errors": {
+        "missingFullName": "Please enter your full name.",
+        "missingPhone": "Please enter your WhatsApp number.",
+        "missingArea": "Please pick your main area.",
+        "missingId": "Please attach a photo of your national ID.",
+        "missingConsent": "Please confirm you have read and accepted the partner agreement.",
+        "generic": "Something went wrong. Please try again."
+      }
+    },
+    "thankYou": {
+      "title": "Welcome to Rento.",
+      "subtitle": "We received your application.",
+      "body": "A member of our team will reach out on WhatsApp within 24 hours to verify your information and walk you through your first submission.",
+      "whatNext": "What happens next",
+      "steps": [
+        "We review your ID and details (under 24 hours).",
+        "We message you on WhatsApp to confirm and welcome you.",
+        "You start submitting listings from your phone."
+      ],
+      "support": "Questions in the meantime?",
+      "supportCta": "Message Rento support",
+      "backHome": "Back to the homepage"
+    },
+    "agreement": {
+      "title": "Rento Partner Agreement",
+      "subtitle": "Simple, fair, and written in plain language.",
+      "lastUpdated": "Last updated: June 2026",
+      "points": [
+        {
+          "title": "1. Rento publishes your listings professionally",
+          "body": "When you submit a property, our team enhances the photos, writes a description in English and French, verifies the location, and publishes it under the Rento brand on rento.dj."
+        },
+        {
+          "title": "2. You earn 50–60% of the commission",
+          "body": "Every closed deal pays a commission (10–20% of the first month's rent for Homes; 15–20% per booking for Stays). On listings you submitted, you receive 50–60% of that commission. The exact share is agreed when you join."
+        },
+        {
+          "title": "3. Rento handles client communication",
+          "body": "Visit bookings, offers, and negotiation happen on the Rento platform. We forward inquiries to you on WhatsApp so you stay in the loop, but clients do not need to know your name to book a visit."
+        },
+        {
+          "title": "4. You submit photos and location — Rento handles the rest",
+          "body": "Your job is to know the property. Our AI pipeline checks photo quality, blurs faces, generates the description, and proposes a Rento Score. Our admin team gives the final approval."
+        },
+        {
+          "title": "5. Your data is private and protected",
+          "body": "Your phone, ID, and personal details are never shown to clients, owners, or other brokers. They are used only by the Rento team for verification and to send you your earnings."
+        },
+        {
+          "title": "6. You can end the partnership anytime",
+          "body": "Either you or Rento can end this agreement with 7 days written notice (WhatsApp counts as written). Any commissions already earned will still be paid."
+        },
+        {
+          "title": "7. Payment by mobile money",
+          "body": "We pay your share by D-Money or Wave within 7 days of receiving the owner's commission. Every payout is itemised so you can check it against your own records."
+        }
+      ],
+      "acceptBlurb": "By tapping the button below, you agree to the Rento Partner Agreement above.",
+      "acceptCta": "I Agree",
+      "back": "Back to registration"
+    },
+    "trust": {
+      "badge": "Your data is safe with Rento",
+      "privacyStatement": "Your information is private. We never share your personal data with anyone. Your ID is used only to verify your identity and protect your earnings."
+    },
+    "faq": {
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "Will Rento take my clients?",
+          "a": "No. Every inquiry on a listing you submitted is forwarded to you on WhatsApp, and your commission share is recorded the moment the property goes live. Even if a client comes back later for another property, your share on the original deal does not change."
+        },
+        {
+          "q": "Will owners know I used Rento?",
+          "a": "Only if you choose to tell them. Owners interact with the Rento brand on the platform; we never disclose who submitted their listing without your permission."
+        },
+        {
+          "q": "When do I get paid?",
+          "a": "Within 7 days of the owner paying us the commission — which happens right after the contract is signed. Payment by D-Money or Wave to the number you registered with."
+        },
+        {
+          "q": "What does Rento do with my ID?",
+          "a": "We use it once, to confirm you are who you say you are. It's stored privately, never shown to clients or other partners, and is deleted on request when you leave the partnership."
+        }
+      ]
+    },
+    "supportPhone": "+253 77 00 00 00",
+    "supportLabel": "Need help? Message Rento support on WhatsApp"
+  }
+}

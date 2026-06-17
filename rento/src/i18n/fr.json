@@ -1,0 +1,379 @@
+{
+  "common": {
+    "brand": "Rento",
+    "tagline": "Trouvez votre place.",
+    "currency": "DJF",
+    "nav": {
+      "homes": "Rento Homes",
+      "stays": "Rento Stays",
+      "howItWorks": "Comment ça marche",
+      "marketReport": "Rapport du marché",
+      "about": "À propos",
+      "contact": "Contact",
+      "signIn": "Se connecter",
+      "listProperty": "Mettre en location"
+    },
+    "footer": {
+      "rights": "Tous droits réservés.",
+      "browse": "Parcourir",
+      "partners": "Partenaires",
+      "company": "Entreprise",
+      "forOwners": "Pour les propriétaires",
+      "forBrokers": "Pour les courtiers",
+      "guarantee": "La Garantie Rento",
+      "privacy": "Confidentialité",
+      "terms": "Conditions"
+    },
+    "cta": {
+      "browse": "Voir les annonces",
+      "bookVisit": "Réserver une visite",
+      "bookNow": "Réserver",
+      "makeOffer": "Faire une offre",
+      "search": "Rechercher",
+      "viewAll": "Tout voir",
+      "viewDetails": "Voir les détails",
+      "learnMore": "En savoir plus"
+    },
+    "language": "Langue",
+    "switchToFrench": "English",
+    "whatsappLabel": "Discuter sur WhatsApp"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "La première plateforme immobilière numérique de Djibouti",
+      "title": "Trouvez votre place.",
+      "subtitle": "Des annonces vérifiées. Aucun frais d'agence pour les clients. Réservez vos visites et négociez en ligne, en toute transparence.",
+      "primaryCta": "Voir les locations",
+      "secondaryCta": "Voir les séjours"
+    },
+    "search": {
+      "title": "Rechercher un bien",
+      "service": "Service",
+      "serviceHomes": "Long terme (Homes)",
+      "serviceStays": "Court terme (Stays)",
+      "area": "Quartier",
+      "areaPlaceholder": "Tous les quartiers",
+      "budget": "Budget max",
+      "budgetPlaceholder": "Tous budgets",
+      "rooms": "Chambres",
+      "roomsAny": "Toutes",
+      "submit": "Rechercher"
+    },
+    "services": {
+      "title": "Deux façons de trouver votre place",
+      "homes": {
+        "name": "Rento Homes",
+        "tag": "Locations longue durée",
+        "description": "Locations longue durée vérifiées avec photos réelles, localisation GPS confirmée, négociation sur la plateforme et un Rento Score sur 10 pour chaque annonce.",
+        "points": [
+          "Photos et localisations vérifiées",
+          "Visites réservables en ligne",
+          "Négociation transparente",
+          "Aucun frais d'agence pour vous"
+        ]
+      },
+      "stays": {
+        "name": "Rento Stays",
+        "tag": "Maisons d'hôtes courte durée",
+        "comingSoon": "Bientôt disponible",
+        "description": "Séjours courts pour expatriés, ONG, militaires et voyageurs d'affaires — tarifs à la nuit, semaine et mois, réservables avant votre arrivée.",
+        "points": [
+          "Nuit, semaine, mois",
+          "Réservation instantanée ou confirmée",
+          "Hôtes vérifiés",
+          "Support local à l'arrivée"
+        ]
+      }
+    },
+    "featured": {
+      "title": "Annonces à la une",
+      "subtitle": "Sélectionnées, vérifiées, prêtes à visiter."
+    },
+    "howItWorks": {
+      "title": "Louer à Djibouti, enfin simple",
+      "subtitle": "Fini la course aux courtiers sur WhatsApp. Voici comment Rento fonctionne.",
+      "steps": [
+        {
+          "title": "Parcourez des annonces vérifiées",
+          "body": "Chaque photo, prix et localisation est vérifié par notre équipe avant publication."
+        },
+        {
+          "title": "Réservez votre visite en ligne",
+          "body": "Choisissez une date et une heure. Confirmation par WhatsApp sous 24 heures."
+        },
+        {
+          "title": "Négociez par écrit",
+          "body": "Faites une offre écrite via la plateforme. Chaque message est horodaté."
+        },
+        {
+          "title": "Signez en confiance",
+          "body": "Le propriétaire ne paie la commission qu'après la signature du contrat."
+        }
+      ]
+    },
+    "guarantee": {
+      "title": "La Garantie Rento",
+      "body": "Si un bien ne correspond pas à l'annonce, votre visite est gratuite et nous vous trouvons une meilleure option sous 48 heures.",
+      "cta": "Lire la garantie"
+    }
+  },
+  "listings": {
+    "title": "Toutes les annonces",
+    "subtitle": "Locations vérifiées à Djibouti-Ville.",
+    "filters": {
+      "service": "Service",
+      "area": "Quartier",
+      "anyArea": "Tous les quartiers",
+      "budget": "Budget max (DJF)",
+      "rooms": "Chambres",
+      "furnished": "Meublé",
+      "any": "Indifférent",
+      "yes": "Oui",
+      "no": "Non",
+      "availableNow": "Disponible maintenant",
+      "reset": "Réinitialiser",
+      "apply": "Appliquer"
+    },
+    "results": {
+      "count": "{count} biens",
+      "empty": "Aucun bien ne correspond à vos filtres.",
+      "sortLabel": "Trier",
+      "sortRecent": "Plus récent",
+      "sortPriceAsc": "Prix : croissant",
+      "sortPriceDesc": "Prix : décroissant",
+      "sortScore": "Meilleur Rento Score"
+    },
+    "card": {
+      "perMonth": "/mois",
+      "bedrooms": "{n} ch",
+      "bathrooms": "{n} sdb",
+      "furnished": "Meublé",
+      "availableFrom": "Disponible {date}"
+    }
+  },
+  "listing": {
+    "score": {
+      "label": "Rento Score",
+      "outOf": "sur 10",
+      "criteria": {
+        "condition": "État général",
+        "light": "Lumière naturelle",
+        "value": "Rapport qualité-prix",
+        "location": "Qualité de l'emplacement",
+        "accuracy": "Conformité aux photos"
+      }
+    },
+    "details": {
+      "title": "Détails",
+      "area": "Quartier",
+      "bedrooms": "Chambres",
+      "bathrooms": "Salles de bain",
+      "furnished": "Meublé",
+      "availableFrom": "Disponible à partir du",
+      "monthlyRent": "Loyer mensuel"
+    },
+    "location": "Emplacement",
+    "description": "À propos de ce bien",
+    "gallery": "Photos",
+    "offer": {
+      "title": "Faire une offre écrite",
+      "rent": "Loyer mensuel proposé (DJF)",
+      "moveIn": "Date d'emménagement",
+      "message": "Message au propriétaire",
+      "submit": "Envoyer l'offre"
+    },
+    "visit": {
+      "title": "Réserver une visite",
+      "date": "Choisissez une date",
+      "time": "Choisissez une heure",
+      "submit": "Demander la visite",
+      "smallprint": "Confirmation par WhatsApp sous 24 heures."
+    },
+    "guaranteeBadge": "Couvert par la Garantie Rento"
+  },
+  "howItWorks": {
+    "title": "Comment fonctionne Rento",
+    "subtitle": "Conçu pour remplacer le système informel des courtiers à Djibouti.",
+    "forClientsTitle": "Pour les clients",
+    "forOwnersTitle": "Pour les propriétaires",
+    "comparisonTitle": "Rento contre courtier traditionnel",
+    "comparison": {
+      "headers": { "criterion": "Ce que vous obtenez", "rento": "Rento", "traditional": "Courtier traditionnel" },
+      "rows": [
+        { "criterion": "Photos et prix vérifiés", "rento": "Toujours", "traditional": "Rarement" },
+        { "criterion": "Frais d'agence pour le client", "rento": "Zéro", "traditional": "1 à 3 mois de loyer" },
+        { "criterion": "Négociation documentée", "rento": "Chaque message enregistré", "traditional": "Chaos WhatsApp" },
+        { "criterion": "Localisation GPS vérifiée", "rento": "Oui", "traditional": "Indications vagues" },
+        { "criterion": "Si l'annonce est trompeuse", "rento": "Visite offerte + remplacement 48 h", "traditional": "Votre problème" }
+      ]
+    }
+  },
+  "about": {
+    "title": "À propos de Rento",
+    "subtitle": "La première plateforme immobilière numérique de Djibouti.",
+    "missionTitle": "Notre mission",
+    "missionBody": "Remplacer le système informel des courtiers par une place de marché numérique, transparente et vérifiée — pour que chercher un logement à Djibouti ne soit plus un jeu de devinettes.",
+    "founderTitle": "Mot du fondateur",
+    "founderBody": "Rento a été créé par des Djiboutiens fatigués des courtiers qui montrent deux photos et demandent trois mois de loyer. Trouver un logement doit être transparent, rapide et gratuit pour les locataires. Le propriétaire ne paie qu'une fois le bail signé."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Nous répondons sur WhatsApp en quelques heures, tous les jours.",
+    "whatsappCta": "Nous écrire sur WhatsApp",
+    "emailLabel": "E-mail"
+  },
+  "marketReport": {
+    "title": "Rapport du marché locatif djiboutien",
+    "subtitle": "Loyers moyens par quartier, mis à jour mensuellement.",
+    "comingSoon": "Le premier rapport sortira dès 100 annonces vérifiées."
+  },
+  "guarantee": {
+    "title": "La Garantie Rento",
+    "promise": "Si un bien visité ne correspond pas à l'annonce, nous prenons en charge la visite et vous proposons une meilleure option sous 48 heures.",
+    "howItWorks": "Après chaque visite, nous vous posons une seule question sur WhatsApp : le bien correspondait-il à l'annonce ? Un seul tap pour répondre « non » et notre équipe vous propose des alternatives le jour même.",
+    "smallprint": "Applicable à toutes les annonces Rento Homes."
+  },
+  "owner": {
+    "submit": {
+      "title": "Mettre votre bien en location",
+      "subtitle": "Annonce gratuite. Nous prenons une commission uniquement à la signature du bail."
+    }
+  },
+  "broker": {
+    "landing": {
+      "headline": "Devenez Partenaire Rento — Gagnez Plus. Travaillez Mieux.",
+      "subtitle": "Nous transformons vos biens en annonces professionnelles et fiables — pour que vous passiez moins de temps à courir et plus de temps à conclure.",
+      "primaryCta": "Devenir Partenaire Rento",
+      "secondaryCta": "Lire le contrat partenaire",
+      "benefitsTitle": "Pourquoi les courtiers choisissent Rento",
+      "benefits": [
+        { "title": "Gagnez 50 à 60 %", "body": "De chaque commission encaissée sur vos annonces signées. Payée par D-Money / Wave après la signature du bail." },
+        { "title": "Les demandes arrivent par WhatsApp", "body": "Vous gardez le contrôle de votre planning. Les clients vous joignent via Rento, jamais directement sur votre numéro privé." },
+        { "title": "Nous faisons le travail ingrat", "body": "Photos, description en français et en anglais, vérification du prix et du GPS — Rento s'en charge." },
+        { "title": "Suivi en direct de vos gains", "body": "Voyez sur votre téléphone quelles annonces sont en attente, en ligne, louées, et combien vous avez gagné." }
+      ],
+      "howTitle": "Comment ça marche",
+      "howSteps": [
+        { "title": "Inscription en 2 minutes", "body": "Nom, téléphone, quartier, photo de la pièce d'identité. C'est tout." },
+        { "title": "Nous vérifions et vous accueillons", "body": "Confirmation sur WhatsApp sous 24 heures." },
+        { "title": "Soumettez vos annonces depuis votre téléphone", "body": "Des photos et la localisation — rien de plus." },
+        { "title": "Soyez payé à la signature", "body": "Versement mobile money, transparence totale sur chaque deal." }
+      ],
+      "trustTitle": "Vos données restent privées.",
+      "trustBody": "Votre numéro, votre pièce d'identité et vos soumissions ne sont jamais partagés en dehors de l'équipe Rento. Votre pièce d'identité sert uniquement à confirmer qui vous êtes et à protéger vos gains.",
+      "ctaSection": "Prêt à développer votre activité ?",
+      "ctaSectionCta": "Commencer mon inscription"
+    },
+    "register": {
+      "title": "Devenir Partenaire Rento",
+      "subtitle": "Gagnez plus. Travaillez mieux. Inscription en 2 minutes.",
+      "intro": "Nous avons juste besoin de quelques informations pour vous vérifier. Votre téléphone et votre pièce d'identité ne sont jamais publiés — ils vous protègent et protègent vos futurs revenus.",
+      "personalSection": "Votre identité",
+      "fullName": "Nom complet",
+      "fullNameHint": "Tel qu'écrit sur votre pièce d'identité nationale.",
+      "phone": "Numéro WhatsApp",
+      "phonePlaceholder": "+253 77 00 00 00",
+      "phoneHint": "Nous y envoyons les confirmations et les demandes des clients. Jamais publié.",
+      "businessSection": "Votre activité",
+      "area": "Quartier principal d'activité",
+      "areaPlaceholder": "Choisissez le quartier que vous connaissez le mieux",
+      "propertiesCount": "Combien de biens gérez-vous actuellement ?",
+      "propertiesAny": "Je débute",
+      "idSection": "Vérification d'identité",
+      "idUpload": "Téléversez une photo de votre pièce d'identité",
+      "idHint": "Utilisée uniquement pour vérification par l'équipe Rento. Jamais partagée, jamais publiée.",
+      "agreementSection": "Contrat partenaire",
+      "agreementSummary": "Avant de soumettre, lisez et acceptez le Contrat Partenaire Rento.",
+      "agreementReadFull": "Lire le contrat complet",
+      "agreementConsent": "J'ai lu et j'accepte le Contrat Partenaire Rento.",
+      "submit": "Envoyer ma candidature",
+      "errors": {
+        "missingFullName": "Veuillez saisir votre nom complet.",
+        "missingPhone": "Veuillez saisir votre numéro WhatsApp.",
+        "missingArea": "Veuillez choisir votre quartier principal.",
+        "missingId": "Veuillez joindre une photo de votre pièce d'identité.",
+        "missingConsent": "Veuillez confirmer que vous avez lu et accepté le contrat partenaire.",
+        "generic": "Une erreur s'est produite. Veuillez réessayer."
+      }
+    },
+    "thankYou": {
+      "title": "Bienvenue chez Rento.",
+      "subtitle": "Nous avons bien reçu votre candidature.",
+      "body": "Un membre de notre équipe vous contactera sur WhatsApp sous 24 heures pour vérifier vos informations et vous accompagner sur votre première soumission.",
+      "whatNext": "Et maintenant ?",
+      "steps": [
+        "Nous vérifions votre pièce d'identité et vos informations (sous 24 h).",
+        "Nous vous écrivons sur WhatsApp pour confirmer et vous accueillir.",
+        "Vous commencez à soumettre des annonces depuis votre téléphone."
+      ],
+      "support": "Une question entre-temps ?",
+      "supportCta": "Écrire au support Rento",
+      "backHome": "Retour à l'accueil"
+    },
+    "agreement": {
+      "title": "Contrat Partenaire Rento",
+      "subtitle": "Simple, juste, écrit en langage clair.",
+      "lastUpdated": "Dernière mise à jour : juin 2026",
+      "points": [
+        {
+          "title": "1. Rento publie vos annonces de façon professionnelle",
+          "body": "Quand vous soumettez un bien, notre équipe améliore les photos, rédige la description en français et en anglais, vérifie la localisation et publie l'annonce sous la marque Rento sur rento.dj."
+        },
+        {
+          "title": "2. Vous touchez 50 à 60 % de la commission",
+          "body": "Chaque dossier signé génère une commission (10 à 20 % du premier mois pour Homes ; 15 à 20 % par réservation pour Stays). Sur les annonces que vous avez soumises, vous recevez 50 à 60 % de cette commission. La part exacte est convenue à votre arrivée."
+        },
+        {
+          "title": "3. Rento gère la communication avec les clients",
+          "body": "Visites, offres et négociations passent par la plateforme Rento. Nous vous transmettons les demandes sur WhatsApp pour que vous restiez informé, mais les clients n'ont pas besoin de connaître votre nom pour réserver une visite."
+        },
+        {
+          "title": "4. Vous fournissez les photos et la localisation — Rento fait le reste",
+          "body": "Votre rôle, c'est de connaître le bien. Notre pipeline IA vérifie la qualité des photos, floute les visages, génère la description et propose un Rento Score. Notre équipe admin donne l'approbation finale."
+        },
+        {
+          "title": "5. Vos données restent privées et protégées",
+          "body": "Votre téléphone, votre pièce d'identité et vos coordonnées ne sont jamais montrés aux clients, aux propriétaires ou aux autres courtiers. Ils sont utilisés uniquement par l'équipe Rento pour vous vérifier et vous payer."
+        },
+        {
+          "title": "6. Vous pouvez arrêter à tout moment",
+          "body": "Vous ou Rento pouvez mettre fin à ce contrat avec un préavis écrit de 7 jours (WhatsApp compte comme écrit). Les commissions déjà gagnées vous seront payées."
+        },
+        {
+          "title": "7. Paiement par mobile money",
+          "body": "Nous vous payons par D-Money ou Wave dans les 7 jours suivant le paiement de la commission par le propriétaire. Chaque virement est détaillé pour que vous puissiez le vérifier."
+        }
+      ],
+      "acceptBlurb": "En cliquant sur le bouton ci-dessous, vous acceptez le Contrat Partenaire Rento ci-dessus.",
+      "acceptCta": "J'accepte",
+      "back": "Retour à l'inscription"
+    },
+    "trust": {
+      "badge": "Vos données sont en sécurité chez Rento",
+      "privacyStatement": "Vos informations sont privées. Nous ne partageons jamais vos données personnelles. Votre pièce d'identité sert uniquement à vérifier votre identité et à protéger vos gains."
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Est-ce que Rento va me prendre mes clients ?",
+          "a": "Non. Chaque demande sur une annonce que vous avez soumise vous est transmise sur WhatsApp, et votre part de commission est enregistrée dès la mise en ligne. Même si un client revient plus tard pour un autre bien, votre part sur le premier dossier ne change pas."
+        },
+        {
+          "q": "Est-ce que les propriétaires sauront que j'ai utilisé Rento ?",
+          "a": "Uniquement si vous choisissez de le leur dire. Les propriétaires voient la marque Rento sur la plateforme ; nous ne révélons jamais qui a soumis leur annonce sans votre autorisation."
+        },
+        {
+          "q": "Quand est-ce que je suis payé ?",
+          "a": "Dans les 7 jours suivant le paiement de la commission par le propriétaire — ce qui arrive juste après la signature du bail. Versement D-Money ou Wave sur le numéro avec lequel vous vous êtes inscrit."
+        },
+        {
+          "q": "Que fait Rento de ma pièce d'identité ?",
+          "a": "Nous l'utilisons une seule fois, pour confirmer que vous êtes bien la bonne personne. Elle est stockée en privé, jamais montrée aux clients ou aux autres partenaires, et supprimée sur demande quand vous quittez le partenariat."
+        }
+      ]
+    },
+    "supportPhone": "+253 77 00 00 00",
+    "supportLabel": "Besoin d'aide ? Écrivez au support Rento sur WhatsApp"
+  }
+}
