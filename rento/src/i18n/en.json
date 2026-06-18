@@ -374,6 +374,200 @@
       ]
     },
     "supportPhone": "+253 77 00 00 00",
-    "supportLabel": "Need help? Message Rento support on WhatsApp"
+    "supportLabel": "Need help? Message Rento support on WhatsApp",
+    "login": {
+      "title": "Sign in to your partner portal",
+      "subtitle": "Use the WhatsApp number you registered with.",
+      "phone": "WhatsApp phone number",
+      "phonePlaceholder": "+253 77 00 00 00",
+      "submit": "Sign in",
+      "noAccount": "Not a partner yet?",
+      "noAccountCta": "Apply to become a Rento Partner",
+      "error": "We could not find a partner with that number. Check it and try again, or apply if you have not yet."
+    },
+    "dashboard": {
+      "title": "My partner dashboard",
+      "greeting": "Welcome back, {name}.",
+      "logout": "Sign out",
+      "newSubmissionCta": "Submit a new property",
+      "sections": {
+        "submissions": "My submissions",
+        "earnings": "My earnings",
+        "inquiries": "Client inquiries"
+      },
+      "submissionsEmpty": "You have not submitted any properties yet. Add your first one in under 2 minutes.",
+      "submissionsEmptyCta": "Submit my first property",
+      "earnings": {
+        "total": "Total earned",
+        "pending": "Pending payouts",
+        "history": "Payment history",
+        "empty": "No payouts yet. They will appear here as soon as deals close.",
+        "nextPayout": "Next payout"
+      },
+      "inquiriesEmpty": "No client inquiries yet. As soon as a client books a visit on one of your listings, you will see it here.",
+      "inquiryFrom": "From {name}",
+      "inquiryWhen": "{when} ago",
+      "viewListing": "View listing"
+    },
+    "submit": {
+      "title": "Submit a property",
+      "subtitle": "6 fields. Under 2 minutes. We do the rest.",
+      "stepLabel": "Step {n} of 6",
+      "photos": {
+        "title": "Photos",
+        "hint": "At least 3 photos. Maximum 20. Tap to take new photos or pick from your gallery — our AI handles brightness, blur, sorting and face privacy automatically.",
+        "cta": "Take or upload photos",
+        "selected": "{n} photos selected",
+        "min": "We need at least 3 photos to publish.",
+        "max": "Maximum 20 photos."
+      },
+      "location": {
+        "title": "Where is the property?",
+        "neighborhoodLabel": "Pick a neighborhood",
+        "neighborhoodPlaceholder": "Choose the area",
+        "mapHint": "Tip: pinning the property on a map gives clients exact directions. Coming next — for now, pick the neighborhood.",
+        "neighborhoods": {
+          "centre-ville": "Centre Ville",
+          "plateau-du-serpent": "Plateau du Serpent",
+          "gabode": "Gabode",
+          "cite-ola": "Cité Ola",
+          "balbala": "Balbala",
+          "quartier-du-port": "Quartier du Port",
+          "arhiba": "Arhiba",
+          "other": "Other"
+        }
+      },
+      "type": {
+        "title": "What type of property?",
+        "apartment": "Apartment",
+        "villa": "Villa",
+        "studio": "Studio",
+        "room": "Room"
+      },
+      "bedrooms": {
+        "title": "How many bedrooms?",
+        "studio": "Studio",
+        "one": "1",
+        "two": "2",
+        "three": "3",
+        "fourPlus": "4+"
+      },
+      "rent": {
+        "title": "Monthly rent (FDJ)",
+        "placeholder": "e.g. 120000"
+      },
+      "notes": {
+        "title": "Anything to add?",
+        "subtitle": "Optional. Tap the microphone to dictate in French or English.",
+        "placeholder": "What makes this property special? (Optional)"
+      },
+      "submit": "Send to Rento / Envoyer à Rento",
+      "submitting": "Sending…",
+      "errors": {
+        "minPhotos": "Please attach at least 3 photos.",
+        "maxPhotos": "Please attach no more than 20 photos.",
+        "missingLocation": "Please pick a neighborhood.",
+        "missingType": "Please pick a property type.",
+        "missingBedrooms": "Please pick the number of bedrooms.",
+        "missingRent": "Please enter the monthly rent.",
+        "generic": "Something went wrong. Please try again."
+      }
+    },
+    "submitDone": {
+      "title": "Received!",
+      "body": "We are reviewing your submission and will notify you within 24 hours.",
+      "ctaDashboard": "Go to my dashboard",
+      "ctaAnother": "Submit another property"
+    },
+    "statuses": {
+      "queued": "Queued",
+      "processing": "Under AI processing",
+      "pending_admin": "Pending review",
+      "live": "Approved & live",
+      "rented": "Deal closed",
+      "rejected": "Rejected — see message",
+      "needs_changes": "Changes requested"
+    }
+  },
+  "admin": {
+    "login": {
+      "title": "Admin sign-in",
+      "subtitle": "Restricted to Rento staff.",
+      "passcode": "Passcode",
+      "submit": "Sign in",
+      "error": "Incorrect passcode."
+    },
+    "dashboard": {
+      "title": "Rento admin",
+      "logout": "Sign out",
+      "queueLabel": "Pending review",
+      "processingLabel": "AI processing",
+      "liveLabel": "Live listings",
+      "brokersLabel": "Partner applications",
+      "viewAll": "View all"
+    },
+    "queue": {
+      "title": "Submission queue",
+      "subtitle": "Properties waiting for your approval.",
+      "empty": "Nothing waiting. Great work.",
+      "from": "From {name}",
+      "submittedAgo": "Received {when} ago"
+    },
+    "review": {
+      "title": "Review submission",
+      "back": "Back to queue",
+      "broker": "Submitted by",
+      "brokerPhone": "WhatsApp",
+      "submittedAt": "Received at",
+      "originalNotes": "Broker notes",
+      "originalNotesEmpty": "Broker added no notes.",
+      "aiPanel": "AI review package",
+      "photosTitle": "Enhanced photos (sorted)",
+      "descriptionEn": "Description (English)",
+      "descriptionFr": "Description (French)",
+      "priceFairness": "Price check",
+      "priceLow": "Below market",
+      "priceFair": "Fair market",
+      "priceHigh": "Above market",
+      "draftScore": "Draft Rento Score",
+      "scoreBreakdown": "Score breakdown",
+      "flags": "Flags detected",
+      "noFlags": "No issues detected.",
+      "locationConfirmed": "Location confirmed",
+      "approve": "Approve & publish",
+      "requestChanges": "Request changes",
+      "reject": "Reject",
+      "rejectionPlaceholder": "Reason — written so the broker can fix and resubmit",
+      "rejectionGuide": "Be warm and specific. Brokers receive this on WhatsApp."
+    },
+    "brokers": {
+      "title": "Partner applications",
+      "subtitle": "Newest first.",
+      "approve": "Approve partner",
+      "phone": "Phone",
+      "area": "Area",
+      "received": "Received",
+      "idFile": "ID file",
+      "empty": "No partner applications yet."
+    }
+  },
+  "ai": {
+    "steps": {
+      "photo_qa": "Photo quality check",
+      "room_detect": "Room detection",
+      "enhance": "Photo enhancement",
+      "face_blur": "Privacy blur",
+      "gps_check": "Location verification",
+      "price_check": "Price fairness",
+      "description": "Description generation",
+      "score": "Rento Score"
+    },
+    "criteria": {
+      "photos": "Photos",
+      "condition": "Condition",
+      "location": "Location",
+      "price": "Price",
+      "completeness": "Completeness"
+    }
   }
 }

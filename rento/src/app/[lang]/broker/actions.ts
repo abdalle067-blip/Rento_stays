@@ -5,6 +5,7 @@ import { saveBrokerSubmission, saveIdUpload } from "@/lib/broker-storage";
 import { notifyAdmin, sendWhatsApp } from "@/lib/notifications";
 import { getDictionary } from "@/i18n/dictionaries";
 import { isLocale, type Locale } from "@/i18n/config";
+import { setBrokerSession } from "@/lib/session";
 
 export type BrokerFormState = {
   ok: boolean;
@@ -68,6 +69,9 @@ export async function submitBrokerApplication(
       `New broker application: ${fullName}`,
       `id=${submission.id}\nphone=${phone}\narea=${area}\nproperties=${propertiesCount}\nlang=${lang}\nid_file=${saved.fileName}\nwelcome=${welcome.slice(0, 60)}...`,
     );
+
+    // Auto-login: drop a session cookie so they land on their dashboard.
+    await setBrokerSession(submission.id);
   } catch (err) {
     console.error("[broker:submit] failed", err);
     return { ok: false, errorKey: "generic" };

@@ -374,6 +374,200 @@
       ]
     },
     "supportPhone": "+253 77 00 00 00",
-    "supportLabel": "Besoin d'aide ? Écrivez au support Rento sur WhatsApp"
+    "supportLabel": "Besoin d'aide ? Écrivez au support Rento sur WhatsApp",
+    "login": {
+      "title": "Connexion à votre portail partenaire",
+      "subtitle": "Utilisez le numéro WhatsApp avec lequel vous vous êtes inscrit.",
+      "phone": "Numéro WhatsApp",
+      "phonePlaceholder": "+253 77 00 00 00",
+      "submit": "Se connecter",
+      "noAccount": "Pas encore partenaire ?",
+      "noAccountCta": "Devenir Partenaire Rento",
+      "error": "Aucun partenaire trouvé avec ce numéro. Vérifiez-le et réessayez, ou inscrivez-vous."
+    },
+    "dashboard": {
+      "title": "Mon portail partenaire",
+      "greeting": "Bon retour, {name}.",
+      "logout": "Se déconnecter",
+      "newSubmissionCta": "Soumettre un nouveau bien",
+      "sections": {
+        "submissions": "Mes soumissions",
+        "earnings": "Mes gains",
+        "inquiries": "Demandes clients"
+      },
+      "submissionsEmpty": "Vous n'avez encore soumis aucun bien. Ajoutez votre premier en moins de 2 minutes.",
+      "submissionsEmptyCta": "Soumettre mon premier bien",
+      "earnings": {
+        "total": "Total perçu",
+        "pending": "Versements en attente",
+        "history": "Historique des paiements",
+        "empty": "Aucun versement pour l'instant. Ils apparaîtront ici dès la signature d'un dossier.",
+        "nextPayout": "Prochain versement"
+      },
+      "inquiriesEmpty": "Aucune demande client pour l'instant. Dès qu'un client réserve une visite, vous la verrez ici.",
+      "inquiryFrom": "De {name}",
+      "inquiryWhen": "Il y a {when}",
+      "viewListing": "Voir l'annonce"
+    },
+    "submit": {
+      "title": "Soumettre un bien",
+      "subtitle": "6 champs. Moins de 2 minutes. Nous faisons le reste.",
+      "stepLabel": "Étape {n} sur 6",
+      "photos": {
+        "title": "Photos",
+        "hint": "Au moins 3 photos. Maximum 20. Touchez pour prendre de nouvelles photos ou choisir dans la galerie — notre IA gère luminosité, netteté, tri et confidentialité des visages automatiquement.",
+        "cta": "Prendre ou téléverser des photos",
+        "selected": "{n} photos sélectionnées",
+        "min": "Il nous faut au moins 3 photos pour publier.",
+        "max": "Maximum 20 photos."
+      },
+      "location": {
+        "title": "Où se situe le bien ?",
+        "neighborhoodLabel": "Choisissez un quartier",
+        "neighborhoodPlaceholder": "Sélectionnez le quartier",
+        "mapHint": "Astuce : épingler le bien sur une carte donne aux clients des indications précises. À venir — pour l'instant, choisissez le quartier.",
+        "neighborhoods": {
+          "centre-ville": "Centre Ville",
+          "plateau-du-serpent": "Plateau du Serpent",
+          "gabode": "Gabode",
+          "cite-ola": "Cité Ola",
+          "balbala": "Balbala",
+          "quartier-du-port": "Quartier du Port",
+          "arhiba": "Arhiba",
+          "other": "Autre"
+        }
+      },
+      "type": {
+        "title": "Quel type de bien ?",
+        "apartment": "Appartement",
+        "villa": "Villa",
+        "studio": "Studio",
+        "room": "Chambre"
+      },
+      "bedrooms": {
+        "title": "Combien de chambres ?",
+        "studio": "Studio",
+        "one": "1",
+        "two": "2",
+        "three": "3",
+        "fourPlus": "4+"
+      },
+      "rent": {
+        "title": "Loyer mensuel (FDJ)",
+        "placeholder": "ex. 120000"
+      },
+      "notes": {
+        "title": "Quelque chose à ajouter ?",
+        "subtitle": "Optionnel. Touchez le micro pour dicter en français ou en anglais.",
+        "placeholder": "Qu'est-ce qui rend ce bien spécial ? (Optionnel)"
+      },
+      "submit": "Envoyer à Rento / Send to Rento",
+      "submitting": "Envoi…",
+      "errors": {
+        "minPhotos": "Veuillez ajouter au moins 3 photos.",
+        "maxPhotos": "Maximum 20 photos.",
+        "missingLocation": "Veuillez choisir un quartier.",
+        "missingType": "Veuillez choisir un type de bien.",
+        "missingBedrooms": "Veuillez choisir le nombre de chambres.",
+        "missingRent": "Veuillez saisir le loyer mensuel.",
+        "generic": "Une erreur s'est produite. Veuillez réessayer."
+      }
+    },
+    "submitDone": {
+      "title": "Reçu !",
+      "body": "Nous examinons votre soumission et vous notifierons sous 24 heures.",
+      "ctaDashboard": "Aller à mon tableau de bord",
+      "ctaAnother": "Soumettre un autre bien"
+    },
+    "statuses": {
+      "queued": "En file",
+      "processing": "Traitement IA",
+      "pending_admin": "En attente de validation",
+      "live": "Approuvé & en ligne",
+      "rented": "Dossier signé",
+      "rejected": "Refusé — voir le message",
+      "needs_changes": "Modifications demandées"
+    }
+  },
+  "admin": {
+    "login": {
+      "title": "Connexion admin",
+      "subtitle": "Réservé à l'équipe Rento.",
+      "passcode": "Code d'accès",
+      "submit": "Se connecter",
+      "error": "Code d'accès incorrect."
+    },
+    "dashboard": {
+      "title": "Administration Rento",
+      "logout": "Se déconnecter",
+      "queueLabel": "À valider",
+      "processingLabel": "Traitement IA",
+      "liveLabel": "Annonces en ligne",
+      "brokersLabel": "Candidatures partenaires",
+      "viewAll": "Tout voir"
+    },
+    "queue": {
+      "title": "File de soumissions",
+      "subtitle": "Biens en attente de votre validation.",
+      "empty": "Rien en attente. Bravo.",
+      "from": "De {name}",
+      "submittedAgo": "Reçu il y a {when}"
+    },
+    "review": {
+      "title": "Examiner la soumission",
+      "back": "Retour à la file",
+      "broker": "Soumis par",
+      "brokerPhone": "WhatsApp",
+      "submittedAt": "Reçu le",
+      "originalNotes": "Notes du courtier",
+      "originalNotesEmpty": "Le courtier n'a pas ajouté de notes.",
+      "aiPanel": "Synthèse IA",
+      "photosTitle": "Photos améliorées (triées)",
+      "descriptionEn": "Description (anglais)",
+      "descriptionFr": "Description (français)",
+      "priceFairness": "Vérification du prix",
+      "priceLow": "Sous le marché",
+      "priceFair": "Prix du marché",
+      "priceHigh": "Au-dessus du marché",
+      "draftScore": "Rento Score (provisoire)",
+      "scoreBreakdown": "Détail du score",
+      "flags": "Signalements",
+      "noFlags": "Aucun problème détecté.",
+      "locationConfirmed": "Localisation confirmée",
+      "approve": "Approuver & publier",
+      "requestChanges": "Demander des modifications",
+      "reject": "Refuser",
+      "rejectionPlaceholder": "Raison — écrite pour que le courtier puisse corriger et resoumettre",
+      "rejectionGuide": "Soyez chaleureux et précis. Les courtiers reçoivent ce message sur WhatsApp."
+    },
+    "brokers": {
+      "title": "Candidatures partenaires",
+      "subtitle": "Les plus récentes d'abord.",
+      "approve": "Approuver le partenaire",
+      "phone": "Téléphone",
+      "area": "Quartier",
+      "received": "Reçue",
+      "idFile": "Pièce d'identité",
+      "empty": "Aucune candidature pour l'instant."
+    }
+  },
+  "ai": {
+    "steps": {
+      "photo_qa": "Contrôle qualité des photos",
+      "room_detect": "Reconnaissance des pièces",
+      "enhance": "Amélioration des photos",
+      "face_blur": "Confidentialité des visages",
+      "gps_check": "Vérification de la localisation",
+      "price_check": "Cohérence du prix",
+      "description": "Génération de la description",
+      "score": "Rento Score"
+    },
+    "criteria": {
+      "photos": "Photos",
+      "condition": "État général",
+      "location": "Emplacement",
+      "price": "Prix",
+      "completeness": "Complétude"
+    }
   }
 }

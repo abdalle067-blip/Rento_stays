@@ -29,13 +29,31 @@ export type Listing = {
 };
 
 export const DJIBOUTI_AREAS = [
+  { value: "centre-ville", en: "Centre Ville", fr: "Centre Ville" },
   { value: "heron", en: "Héron", fr: "Héron" },
   { value: "plateau-du-serpent", en: "Plateau du Serpent", fr: "Plateau du Serpent" },
   { value: "haramous", en: "Haramous", fr: "Haramous" },
+  { value: "gabode", en: "Gabode", fr: "Gabode" },
+  { value: "cite-ola", en: "Cité Ola", fr: "Cité Ola" },
+  { value: "quartier-du-port", en: "Quartier du Port", fr: "Quartier du Port" },
+  { value: "arhiba", en: "Arhiba", fr: "Arhiba" },
   { value: "quartier-1", en: "Quartier 1", fr: "Quartier 1" },
   { value: "quartier-7", en: "Quartier 7", fr: "Quartier 7" },
   { value: "ambouli", en: "Ambouli", fr: "Ambouli" },
   { value: "balbala", en: "Balbala", fr: "Balbala" },
+  { value: "other", en: "Other", fr: "Autre" },
+] as const;
+
+// Subset shown in the broker submission form — matches the user-facing onboarding spec.
+export const SUBMIT_NEIGHBORHOODS = [
+  "centre-ville",
+  "plateau-du-serpent",
+  "gabode",
+  "cite-ola",
+  "balbala",
+  "quartier-du-port",
+  "arhiba",
+  "other",
 ] as const;
 
 const PLACEHOLDER = (seed: string, w = 1200, h = 800) =>

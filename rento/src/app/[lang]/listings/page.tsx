@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { ListingCard } from "@/components/ListingCard";
-import { DJIBOUTI_AREAS, SEED_LISTINGS, type Listing, type ServiceType } from "@/lib/seed-listings";
+import { DJIBOUTI_AREAS, type Listing, type ServiceType } from "@/lib/seed-listings";
+import { getAllListings } from "@/lib/listings-merge";
 import { tpl } from "@/lib/utils";
 
 type SearchParams = {
@@ -75,7 +76,8 @@ export default async function ListingsPage({
   const t = dict.listings;
   const mapView = sp.view === "map";
 
-  const results = filterListings(SEED_LISTINGS, sp);
+  const all = await getAllListings();
+  const results = filterListings(all, sp);
   const bbox = buildBbox(results);
   const mapSrc = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox.west}%2C${bbox.south}%2C${bbox.east}%2C${bbox.north}&layer=mapnik`;
   const addedTodayLabel = locale === "fr" ? "Ajouté aujourd'hui" : "Added Today";

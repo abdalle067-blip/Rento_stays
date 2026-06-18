@@ -5,10 +5,12 @@ import { notFound } from "next/navigation";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { RentoScoreBadge } from "@/components/RentoScoreBadge";
-import { getListing, localizedArea, SEED_LISTINGS } from "@/lib/seed-listings";
+import { localizedArea, SEED_LISTINGS } from "@/lib/seed-listings";
+import { getListingBySlug } from "@/lib/listings-merge";
 import { formatDate, formatPriceDJF } from "@/lib/utils";
 
 export async function generateStaticParams() {
+  // Seed-only at build time; runtime-added approved submissions are resolved on demand.
   return SEED_LISTINGS.map((l) => ({ slug: l.slug }));
 }
 
@@ -17,7 +19,7 @@ export async function generateMetadata({
 }: PageProps<"/[lang]/listings/[slug]">): Promise<Metadata> {
   const { lang, slug } = await params;
   if (!isLocale(lang)) return {};
-  const listing = getListing(slug);
+  const listing = await getListingBySlug(slug);
   if (!listing) return {};
   const title = listing.title[lang];
   const description = listing.description[lang].slice(0, 160);
@@ -41,7 +43,7 @@ export default async function ListingDetailPage({
   if (!isLocale(lang)) notFound();
   const locale = lang as Locale;
   const dict = await getDictionary(locale);
-  const listing = getListing(slug);
+  const listing = await getListingBySlug(slug);
   if (!listing) notFound();
 
   const t = dict.listing;

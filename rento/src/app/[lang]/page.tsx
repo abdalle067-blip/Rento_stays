@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { ListingCard } from "@/components/ListingCard";
-import { DJIBOUTI_AREAS, SEED_LISTINGS } from "@/lib/seed-listings";
+import { DJIBOUTI_AREAS } from "@/lib/seed-listings";
+import { getAllListings } from "@/lib/listings-merge";
 
 export default async function HomePage({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -11,7 +12,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
   const locale = lang as Locale;
   const dict = await getDictionary(locale);
   const t = dict.home;
-  const featured = SEED_LISTINGS.slice(0, 3);
+  const featured = (await getAllListings()).slice(0, 3);
   const addedTodayLabel = locale === "fr" ? "Ajouté aujourd'hui" : "Added Today";
 
   return (

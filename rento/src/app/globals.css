@@ -39,6 +39,13 @@
   --color-mint-500: #10b981;
   --color-rose-500: #f43f5e;
 
+  --color-gold-50: #fbf7eb;
+  --color-gold-100: #f5ebc6;
+  --color-gold-300: #e0bf5b;
+  --color-gold-500: #c9a84c;
+  --color-gold-700: #806530;
+  --color-gold-800: #5d4a26;
+
   /* Page surfaces */
   --color-background: #f4f6fb;
   --color-surface: #ffffff;
